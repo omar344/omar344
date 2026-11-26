@@ -5,15 +5,14 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=omar344&color=4AB197&style=flat&label=Profile+Views" alt="Profile Views" />
 </div>
-<br>
 
 <div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=4AB197&center=true&vCenter=true&width=435&lines=Back-end+Software+Engineer;.NET+%26+FastAPI+Developer;RAG+%26+LLM+Applications;Competitive+Programmer;Always+Building+and+Shipping)](https://git.io/typing-svg)
 
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/omar-abadi/)
 [![Codeforces Badge](https://img.shields.io/badge/Codeforces-Profile-informational?style=flat&logo=codeforces&logoColor=white&color=1f8acb)](https://codeforces.com/profile/3mar_Ismail)
 [![Portfolio Badge](https://img.shields.io/badge/Portfolio-Website-informational?style=flat&logo=vercel&logoColor=white&color=black)](https://omar-dusky.vercel.app/)
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=4AB197&center=true&vCenter=true&width=435&lines=Back-end+Software+Engineer;AI+%26+ML+Enthusiast;Competitive+Programmer;Always+Building+and+Shipping)](https://git.io/typing-svg)
 
 </div>
 
@@ -36,7 +35,7 @@ I build APIs and backend services, design clean database schemas, and care about
 
 ---
 
-##  What I'm Currently Building
+## 🔧 What I'm Currently Building
 
 - **[AI WhatsApp Agent SaaS](https://github.com/omar344/ai-whatsapp-agent-saas)**: A multi-tenant ASP.NET Core platform that brings conversational AI agents into WhatsApp to automate customer interactions (in progress).
 - **[JobQuest](https://github.com/omar344/JobQuest)**: The backend API for a freelance platform connecting freelancers with clients, built with Clean Architecture, EF Core, and .NET Aspire (in progress).
@@ -45,7 +44,7 @@ I build APIs and backend services, design clean database schemas, and care about
 
 ---
 
-## Featured Projects
+## ⭐ Featured Projects
 
 <br>
 
@@ -55,18 +54,25 @@ I build APIs and backend services, design clean database schemas, and care about
 <a href="https://github.com/omar344/Mobile_Accessories_Ecommerce">
   <img align="center" style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=omar344&repo=Mobile_Accessories_Ecommerce&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
 </a>
+<a href="https://github.com/omar344/multi-model-rag-app">
+  <img align="center" style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=omar344&repo=multi-model-rag-app&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
+</a>
+<a href="https://github.com/omar344/ai-whatsapp-agent-saas">
+  <img align="center" style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api/pin/?username=omar344&repo=ai-whatsapp-agent-saas&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
+</a>
 
 <br>
 <br>
 
-## &#x1f4c8; GitHub Stats
+---
+
+## 📈 GitHub Stats
 
 <br>
 
 <a href="https://github.com/omar344">
   <img align="center" style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omar344&layout=compact&hide=html,css&title_color=ffffff&text_color=c9cacc&icon_color=4AB197&bg_color=1A2B34" />
 </a>
-
 <a href="https://github.com/omar344">
   <img align="center" style="margin:0.5rem" src="https://github-readme-stats.vercel.app/api?username=omar344&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=4AB097&bg_color=1A2B34" alt="Omar's GitHub Stats" />
 </a>
@@ -74,11 +80,13 @@ I build APIs and backend services, design clean database schemas, and care about
 <br>
 
 <a href="https://github.com/omar344">
-  <img align="center" style="margin:0.5rem" src="https://github-readme-streak-stats.herokuapp.com/?user=omar344&theme=dark&background=1A2B34&ring=4AB197&fire=4AB197&currStreakLabel=ffffff&sideLabels=c9cacc&dates=c9cacc&sideNums=ffffff&currStreakNum=ffffff" alt="Omar's GitHub Streak" />
+  <img align="center" style="margin:0.5rem" src="https://streak-stats.demolab.com/?user=omar344&theme=dark&background=1A2B34&ring=4AB197&fire=4AB197&currStreakLabel=ffffff&sideLabels=c9cacc&dates=c9cacc&sideNums=ffffff&currStreakNum=ffffff" alt="Omar's GitHub Streak" />
 </a>
 
 <br>
 <br>
+
+---
 
 ## 💼 Skills
 
@@ -120,7 +128,7 @@ I build APIs and backend services, design clean database schemas, and care about
 
 ---
 
-## Let's Connect
+## 🤝 Let's Connect
 
 I'm always open to interesting conversations, collaborations, and new opportunities.
 
@@ -130,16 +138,6 @@ I'm always open to interesting conversations, collaborations, and new opportunit
 
 <br>
 
----
-
-## 🐍 Contribution Graph
-
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omar344/omar344/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/omar344/omar344/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/omar344/omar344/output/github-contribution-grid-snake.svg">
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=4AB197&height=100&section=footer" alt="footer" />
 </div>
-
-<br>
