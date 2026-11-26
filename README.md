@@ -86,7 +86,6 @@ I build APIs and backend services, design clean database schemas, and care about
 
 ![](https://img.shields.io/badge/Code-C%23-informational?style=flat&logo=csharp&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Code-ASP.NET_Core-informational?style=flat&logo=.net&logoColor=white&color=4AB197)
-![](https://img.shields.io/badge/Code-ASP.NET_MVC-informational?style=flat&logo=.net&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Code-FastAPI-informational?style=flat&logo=fastapi&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Code-JavaScript-informational?style=flat&logo=javascript&logoColor=white&color=4AB197)
@@ -96,25 +95,23 @@ I build APIs and backend services, design clean database schemas, and care about
 ![](https://img.shields.io/badge/Code-HTML-informational?style=flat&logo=html5&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Code-CSS-informational?style=flat&logo=css3&logoColor=white&color=4AB197)
 
-**AI / Machine Learning**
+**AI**
 
 ![](https://img.shields.io/badge/AI-LLMs_%26_RAG-informational?style=flat&logo=openai&logoColor=white&color=4AB197)
-![](https://img.shields.io/badge/AI-LangChain-informational?style=flat&logo=chainlink&logoColor=white&color=4AB197)
-![](https://img.shields.io/badge/AI-Vector_Databases-informational?style=flat&logo=pinecone&logoColor=white&color=4AB197)
-![](https://img.shields.io/badge/AI-Machine_Learning-informational?style=flat&logo=scikitlearn&logoColor=white&color=4AB197)
+![](https://img.shields.io/badge/AI-Vector_Databases-informational?style=flat&logo=qdrant&logoColor=white&color=4AB197)
 
 **Data & Databases**
 
 ![](https://img.shields.io/badge/DB-SQL_Server-informational?style=flat&logo=microsoftsqlserver&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/DB-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/DB-MongoDB-informational?style=flat&logo=mongodb&logoColor=white&color=4AB197)
+![](https://img.shields.io/badge/DB-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/DB-Entity_Framework_Core-informational?style=flat&logo=.net&logoColor=white&color=4AB197)
 
 **Tools & Practices**
 
 ![](https://img.shields.io/badge/Tool-Git-informational?style=flat&logo=git&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Tool-Docker-informational?style=flat&logo=docker&logoColor=white&color=4AB197)
-![](https://img.shields.io/badge/Tool-GitHub_Actions-informational?style=flat&logo=githubactions&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Practice-Data_Structures_%26_Algorithms-informational?style=flat&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Practice-Design_Patterns-informational?style=flat&logoColor=white&color=4AB197)
 ![](https://img.shields.io/badge/Practice-RESTful_APIs-informational?style=flat&logoColor=white&color=4AB197)
